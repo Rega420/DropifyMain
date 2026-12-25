@@ -1,0 +1,6 @@
+{
+  "name": "DropifyCommerce",
+  "description": "Interactive visual of the DropifyCommerce commerce workspace, multilingual interface, ledger records, and admin preview.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
